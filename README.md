@@ -42,6 +42,8 @@ Edits and deletions are mirrored for up to 30 days after the original relay. Del
 
 Put `DISCORD_BOT_TOKEN` and `FLUXER_BOT_TOKEN` in `.env` and run `docker compose up -d --build`.
 Compose stores SQLite at `/app/data/bridge.sqlite` in the `bridge-data` volume.
+Pushes to `main` and `v*` tags publish `ghcr.io/linx-systems/fluxer-discord-bridge` (tags `edge`, `sha-<short>`, and `1.2.3` / `1.2` for releases).
+
 A fatal gateway close stops the bridge and marks the container unhealthy. Fix the cause and run `docker compose restart bridge`.
 
 To move an existing database, stop the old bridge, then run this from the repository root before the first Compose start (it copies nothing if the volume already has a database):

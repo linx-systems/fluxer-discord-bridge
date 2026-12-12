@@ -1,0 +1,38 @@
+{
+  "name": "fluxer-discord-bridge",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.17"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json",
+    "lint": "biome lint --error-on-warnings .",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "check": "biome ci --error-on-warnings .",
+    "test": "vitest run",
+    "start": "node dist/main.js"
+  },
+  "dependencies": {
+    "@discordjs/rest": "^2.6.3",
+    "@discordjs/ws": "^2.0.4",
+    "discord-api-types": "^0.38.62"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@types/node": "^24.19.4",
+    "@types/ws": "^8.18.2",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "ws": "^8.23.1"
+  },
+  "optionalDependencies": {
+    "@discordjs/voice": "1.0.0-dev.1796515307-1b0ed9914",
+    "@evan/opus": "1.0.3",
+    "@livekit/rtc-node": "1.2.4",
+    "@snazzah/davey": "0.2.0"
+  }
+}

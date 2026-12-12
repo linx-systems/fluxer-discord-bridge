@@ -1,0 +1,16 @@
+services:
+  bridge:
+    build: .
+    env_file: .env
+    environment:
+      DISCORD_BOT_TOKEN_FILE: ""
+      FLUXER_BOT_TOKEN_FILE: ""
+      BRIDGE_DB: /app/data/bridge.sqlite
+    volumes:
+      - bridge-data:/app/data
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 20s
+
+volumes:
+  bridge-data:

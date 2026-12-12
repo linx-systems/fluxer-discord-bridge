@@ -120,3 +120,7 @@ cannot load on your host, the text bridge remains available.
 ## Development
 
 `npm run check` (Biome lint, format and import order), `npm run typecheck` and `npm test` run in CI. `npm run format` rewrites files. WebStorm and VS Code have a Biome plugin; the settings come from `biome.json`.
+
+## License
+
+[MIT](LICENSE)

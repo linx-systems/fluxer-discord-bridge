@@ -8,4 +8,3 @@
 - Custom reaction emoji IDs are server-specific. The destination emoji must resolve locally. Fluxer accepts the URL-encoded `name:id` identifier.
 
 Fluxer returns 200 for attachment removal via PATCH but keeps the files, so the bridge sends a replacement copy.
-
